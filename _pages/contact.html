@@ -15,7 +15,11 @@ redirect_from:
 {% endif %}
 
 <p>
-    <i class="fas fa-fw fa-envelope" aria-hidden="true"></i> {{ author.email }} <br>
+    <i class="fas fa-fw fa-envelope" aria-hidden="true"></i>
+    <a href="mailto:{{ author.email }}">{{ author.email }}</a> (KTH)<br>
+
+    <i class="fas fa-fw fa-envelope" aria-hidden="true"></i>
+    <a href="mailto:victor.nan@datlantis.eu">victor.nan@datlantis.eu</a> (Datlantis)<br>
     <i class="fab fa-fw fa-github" aria-hidden="true"></i> <a href="https://github.com/{{ author.github }}"> ViktorNfa</a><br>
     <i class="fas fa-fw fa-graduation-cap"></i> <a href="{{ author.googlescholar }}"> Google Scholar</a>
 </p>

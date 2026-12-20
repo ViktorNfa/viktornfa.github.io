@@ -3,8 +3,8 @@ title: "Agentic Neuro–Symbolic Planning and Commissioning for Human-in-the-Loo
 collection: publications
 type: "journal" # "journal", "conference", "other"
 authors: "Liu Z., <b>Nan Fernandez-Ayala V.</b>, Wang T., Qin Q., Vincent Wang X., V. Dimarogonas D. and Wang L."
-date: 2026-06-06
-venue: 'IEEE Transactions on Industrial Informatics (TII)'
+date: 2027-01-01
+venue: 'IEEE Transactions on Industrial Informatics (TII) (submitted)'
 # citation: 'Your Name. &quot;Paper Title.&quot; <i>Journal 1</i>.' # If not defined, the recommended citation is automatically generated
 paperurl: 'https://arxiv.org/pdf/2606.08214' #.pdf file link, can be "http://..." or a file name inside files/
 # permalink: /publication/paper-title-number-1
@@ -23,7 +23,7 @@ Flexible robotic automation requires systems that interpret operator intent, ver
 {: .text-justify}
 
 ## Media
-Picture of the sequence that th neuro-symbolic algorithm follows.
+Sequence of operations performed by the neuro-symbolic algorithm.
 
 ![robot architecture]({{base_path}}/images/tii26/algo_sequence.png){: width="1000" }
 

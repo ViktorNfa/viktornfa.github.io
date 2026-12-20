@@ -1,12 +1,12 @@
 ---
-title: "From Pixels to Shelf: End-to-End Algorithmic Control of a Mobile Manipulator for Supermarket Stocking and Fronting"
+title: "From Pixels to Shelf: An Integrated Robotic System for Autonomous Supermarket Stocking with a Mobile Manipulator"
 collection: publications
 type: "conference" # "journal", "conference", "other"
 authors: "Peron D., <b>Nan Fernandez-Ayala V.</b> and Segelmark L."
-date: 2026-02-06
-venue: 'Conference on Automation Science and Engineering (CASE)'
+date: 2026-08-17
+venue: 'IEEE International Conference on Automation Science and Engineering (CASE)'
 # citation: 'Your Name. &quot;Paper Title.&quot; <i>Journal 1</i>.' # If not defined, the recommended citation is automatically generated
-paperurl: 'https://arxiv.org/pdf/2509.11740' #.pdf file link, can be "http://..." or a file name inside files/
+paperurl: 'https://ieeexplore.ieee.org/document/11704237' #.pdf file link, can be "http://..." or a file name inside files/
 # permalink: /publication/paper-title-number-1
 extra_links: # Can have a url with "https://..." or "#section-name" for a reference to a section in this .md page, e.g #media
   - text: Open version
@@ -30,13 +30,12 @@ Picture of the integrated solution on a mock-up store.
 ## BibTex
 
 ```bibtex
-@misc{fernandezayala2025estimatingunknowndynamicscost,
-      title={From Pixels to Shelf: End-to-End Algorithmic Control of a Mobile Manipulator for Supermarket Stocking and Fronting}, 
-      author={Davide Peron and Victor Nan Fernandez-Ayala and Lukas Segelmark},
-      year={2025},
-      eprint={2509.11740},
-      archivePrefix={arXiv},
-      primaryClass={cs.RO},
-      url={https://arxiv.org/abs/2509.11740}, 
+@inproceedings{peron2026pixels,
+  author={Davide Peron and Victor Nan Fernandez-Ayala and Lukas Segelmark},
+  title={From Pixels to Shelf: An Integrated Robotic System for Autonomous Supermarket Stocking with a Mobile Manipulator},
+  booktitle={2026 IEEE 22nd International Conference on Automation Science and Engineering (CASE)},
+  year={2026},
+  pages={1410-1417},
+  doi={10.1109/CASE69030.2026.11704237}
 }
 ```

@@ -5,12 +5,12 @@ collection: projects
 # paperurl: "https://link_to_related_paper"
 link: "https://www.digitalfutures.kth.se/project/sharcex-synergistic-human-robot-collaboration-in-extreme-environments-simulation-to-experimental-validation/"
 cover_gallery:
-  - image_path: sharcex/big_photo_tank.jpg
-    alt: "Tank and BlueROV2 robot 1"
-    title: "Experimental tank 1"
-  - image_path: sharcex/small_photo_tank.jpg
-    alt: "Tank and BlueROV2 robot 2"
-    title: "Experimental tank 2"
+  - image_path: sharcex/sam_diver_1200.jpg
+    alt: "Diver Robot Interaction"
+    title: "Diver Robot Interaction"
+  # - image_path: sharcex/small_photo_tank.jpg
+  #   alt: "Tank and BlueROV2 robot 2"
+  #   title: "Experimental tank 2"
   # - image_path: 500x300.png
   #   url: https://flic.kr/p/8a6Ven
   #   alt: "placeholder image 3"
