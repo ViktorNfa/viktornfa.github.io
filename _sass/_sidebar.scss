@@ -29,6 +29,13 @@
     padding-right: 0;
   }
 
+  // Let the whole profile scroll with the page on short screens.
+  @media (min-width: $large) and (max-height: 560px) {
+    &.sticky {
+      position: static;
+    }
+  }
+
   h2, h3, h4, h5, h6 {
     margin-bottom: 0;
     font-family: $sans-serif-narrow;
@@ -88,6 +95,9 @@
     // makes image round with 50%
 
     @include breakpoint($large) {
+      aspect-ratio: 1;
+      object-fit: cover;
+      object-position: center 65%;
       padding: 1px;
       border: 2px solid $border-color;
     }
@@ -127,7 +137,9 @@
 
   @include breakpoint($large) {
     margin-top: 10px;
-    margin-bottom: 20px;
+    margin-bottom: 10px;
+    // Use part of the column gap to fit the Datlantis role on one line.
+    width: 15em;
   }
 }
 
