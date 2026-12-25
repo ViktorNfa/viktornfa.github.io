@@ -228,6 +228,7 @@ defaults:
       path: ""
       type: publications
     values:
+      content_class: text-justify
       layout: single
       author_profile: true
       share: false
@@ -237,6 +238,7 @@ defaults:
       path: ""
       type: projects
     values:
+      content_class: text-justify
       layout: single
       author_profile: true
       share: false

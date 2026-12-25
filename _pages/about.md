@@ -3,6 +3,7 @@ permalink: /
 # title: "About me"
 excerpt: "About me"
 author_profile: true
+content_class: text-justify
 redirect_from: 
   - /about/
   - /about.html
