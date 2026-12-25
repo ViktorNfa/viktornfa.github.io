@@ -5,12 +5,8 @@ collection: projects
 # paperurl: "https://link_to_related_paper"
 link: "https://www.vinnova.se/en/p/integrated-aerialsurfacesubsurface-autonomy-for-extreme-environments-i-see"
 cover_gallery:
-  - image_path: isee/sam.png
-    alt: "SAM autonomous underwater vehicle"
-    title: "SAM AUV"
-  - image_path: isee/ResidualRun10.png
-    alt: "SAM autonomous underwater vehicle in simulation"
-    title: "SAM simulation"
+  - image_path: isee/marinarium.webp
+    alt: "Overhead view of SAM, a yellow autonomous underwater vehicle, in the Marinarium tank"
 ---
 
 {% include base_path %}

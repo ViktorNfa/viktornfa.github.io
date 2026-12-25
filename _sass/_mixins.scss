@@ -2,6 +2,20 @@
    MIXINS
    ========================================================================== */
 
+@mixin desktop-container {
+  @include breakpoint($large) {
+    width: 94%;
+    max-width: 1100px;
+  }
+}
+
+@mixin content-column {
+  @include breakpoint($large) {
+    float: right;
+    width: calc(100% - #{$profile-width} - 2.5em);
+  }
+}
+
 %tab-focus {
   /* Default*/
   outline: thin dotted $warning-color;

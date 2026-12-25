@@ -9,14 +9,7 @@
     @include span(12 of 12);
   }
 
-  @include breakpoint($large) {
-    @include span(10 of 12 last);
-    @include prefix(0.5 of 12);
-
-    &.archive--narrow {
-      @include suffix(2 of 12);
-    }
-  }
+  @include content-column;
 
   a {
     // text-decoration: underline;
@@ -96,18 +89,6 @@
    ========================================================================== */
 
 .list__item {
-  // @include breakpoint($medium) {
-  //   padding-right: $right-sidebar-width-narrow;
-  // }
-
-  // @include breakpoint($large) {
-  //   padding-right: $right-sidebar-width-narrow;
-  // }
-
-  @include breakpoint($x-large) {
-    padding-right: $right-sidebar-width-narrow;
-  }
-
   .page__meta {
     margin: 0 0 4px;
   }

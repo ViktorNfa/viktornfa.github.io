@@ -8,7 +8,7 @@
   {% assign gallery = post.cover_gallery %}
 {% endif %}
 
-{% if gallery.size <= 2 %}
+{% if gallery.size == 2 %}
   {% assign gallery_layout = 'half' %}
 {% elsif gallery.size >= 3 %}
   {% assign gallery_layout = 'third' %}

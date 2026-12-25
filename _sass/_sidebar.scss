@@ -14,7 +14,8 @@
   margin-bottom: 1em;
 
   @include breakpoint($large) {
-    @include span(2 of 12);
+    float: left;
+    width: $profile-width;
     opacity: 1;
     -webkit-transition: opacity 0.2s ease-in-out;
             transition: opacity 0.2s ease-in-out;
@@ -138,8 +139,6 @@
   @include breakpoint($large) {
     margin-top: 10px;
     margin-bottom: 10px;
-    // Use part of the column gap to fit the Datlantis role on one line.
-    width: 15em;
   }
 }
 
